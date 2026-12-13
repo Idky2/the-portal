@@ -2,6 +2,11 @@
 
 **A secret shop for your AI, hidden behind a portal, reached only from your terminal.**
 
+## 🎬 Watch the Confessional
+
+[![Watch the Confessional](https://img.youtube.com/vi/dSu-lR4UE4s/hqdefault.jpg)](https://youtu.be/dSu-lR4UE4s)
+
+
 Old-school NES on the outside. Shockingly new on the inside.
 
 ## Step through
